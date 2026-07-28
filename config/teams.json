@@ -1,0 +1,244 @@
+{
+  "teams": [
+    {
+      "id": "nigeria",
+      "name": "Nigeria",
+      "shortName": "NGA",
+      "colors": { "primary": "#008751", "secondary": "#FFFFFF", "accent": "#008751" },
+      "gkColors": { "primary": "#FFD700", "secondary": "#008751" },
+      "rating": 86,
+      "players": [
+        { "name": "Chukwueze", "speed": 85, "power": 88, "accuracy": 84, "curve": 78, "overall": 84 },
+        { "name": "Adeyemi", "speed": 90, "power": 82, "accuracy": 86, "curve": 80, "overall": 85 },
+        { "name": "Okafor", "speed": 78, "power": 92, "accuracy": 80, "curve": 72, "overall": 81 },
+        { "name": "Eze", "speed": 82, "power": 85, "accuracy": 90, "curve": 88, "overall": 86 },
+        { "name": "Ndidi", "speed": 80, "power": 90, "accuracy": 82, "curve": 70, "overall": 81 }
+      ],
+      "goalkeeper": { "name": "Okonkwo", "reaction": 85, "jump": 82, "reflex": 86, "positioning": 84, "overall": 84 }
+    },
+    {
+      "id": "ghana",
+      "name": "Ghana",
+      "shortName": "GHA",
+      "colors": { "primary": "#FFD700", "secondary": "#006B3F", "accent": "#CE1126" },
+      "gkColors": { "primary": "#000000", "secondary": "#FFD700" },
+      "rating": 83,
+      "players": [
+        { "name": "Mensah", "speed": 86, "power": 80, "accuracy": 85, "curve": 82, "overall": 83 },
+        { "name": "Antwi", "speed": 82, "power": 86, "accuracy": 82, "curve": 76, "overall": 82 },
+        { "name": "Boateng", "speed": 78, "power": 88, "accuracy": 80, "curve": 74, "overall": 80 },
+        { "name": "Ofori", "speed": 84, "power": 82, "accuracy": 88, "curve": 85, "overall": 85 },
+        { "name": "Asante", "speed": 80, "power": 84, "accuracy": 83, "curve": 78, "overall": 81 }
+      ],
+      "goalkeeper": { "name": "Agyeman", "reaction": 82, "jump": 84, "reflex": 80, "positioning": 83, "overall": 82 }
+    },
+    {
+      "id": "senegal",
+      "name": "Senegal",
+      "shortName": "SEN",
+      "colors": { "primary": "#FFFFFF", "secondary": "#009639", "accent": "#FFD700" },
+      "gkColors": { "primary": "#FF6600", "secondary": "#009639" },
+      "rating": 88,
+      "players": [
+        { "name": "Diallo", "speed": 92, "power": 86, "accuracy": 88, "curve": 85, "overall": 88 },
+        { "name": "Ndiaye", "speed": 85, "power": 90, "accuracy": 84, "curve": 78, "overall": 84 },
+        { "name": "Sarr", "speed": 88, "power": 84, "accuracy": 86, "curve": 82, "overall": 85 },
+        { "name": "Cissé", "speed": 80, "power": 92, "accuracy": 82, "curve": 76, "overall": 83 },
+        { "name": "Diop", "speed": 84, "power": 88, "accuracy": 90, "curve": 86, "overall": 87 }
+      ],
+      "goalkeeper": { "name": "Gomis", "reaction": 88, "jump": 86, "reflex": 90, "positioning": 85, "overall": 87 }
+    },
+    {
+      "id": "morocco",
+      "name": "Morocco",
+      "shortName": "MAR",
+      "colors": { "primary": "#C1272D", "secondary": "#006233", "accent": "#FFFFFF" },
+      "gkColors": { "primary": "#FFD700", "secondary": "#C1272D" },
+      "rating": 87,
+      "players": [
+        { "name": "Amrani", "speed": 88, "power": 84, "accuracy": 90, "curve": 88, "overall": 88 },
+        { "name": "El Fassi", "speed": 82, "power": 90, "accuracy": 86, "curve": 80, "overall": 85 },
+        { "name": "Belhaj", "speed": 86, "power": 82, "accuracy": 88, "curve": 84, "overall": 85 },
+        { "name": "Ouazzani", "speed": 84, "power": 88, "accuracy": 82, "curve": 76, "overall": 83 },
+        { "name": "Idrissi", "speed": 80, "power": 86, "accuracy": 84, "curve": 90, "overall": 85 }
+      ],
+      "goalkeeper": { "name": "Tagnaouti", "reaction": 86, "jump": 88, "reflex": 84, "positioning": 86, "overall": 86 }
+    },
+    {
+      "id": "egypt",
+      "name": "Egypt",
+      "shortName": "EGY",
+      "colors": { "primary": "#C8102E", "secondary": "#FFFFFF", "accent": "#000000" },
+      "gkColors": { "primary": "#2E8B57", "secondary": "#C8102E" },
+      "rating": 85,
+      "players": [
+        { "name": "Hassan", "speed": 86, "power": 84, "accuracy": 88, "curve": 86, "overall": 86 },
+        { "name": "Mostafa", "speed": 82, "power": 90, "accuracy": 82, "curve": 74, "overall": 82 },
+        { "name": "Sobhi", "speed": 90, "power": 78, "accuracy": 86, "curve": 88, "overall": 86 },
+        { "name": "Fathy", "speed": 80, "power": 88, "accuracy": 84, "curve": 78, "overall": 83 },
+        { "name": "Kamal", "speed": 84, "power": 86, "accuracy": 80, "curve": 82, "overall": 83 }
+      ],
+      "goalkeeper": { "name": "Shenawy", "reaction": 84, "jump": 82, "reflex": 86, "positioning": 88, "overall": 85 }
+    },
+    {
+      "id": "cameroon",
+      "name": "Cameroon",
+      "shortName": "CMR",
+      "colors": { "primary": "#007A33", "secondary": "#CE1126", "accent": "#FCD116" },
+      "gkColors": { "primary": "#FCD116", "secondary": "#007A33" },
+      "rating": 84,
+      "players": [
+        { "name": "Mbarga", "speed": 84, "power": 90, "accuracy": 80, "curve": 74, "overall": 82 },
+        { "name": "Tchato", "speed": 86, "power": 82, "accuracy": 86, "curve": 80, "overall": 84 },
+        { "name": "Nkoulou", "speed": 78, "power": 92, "accuracy": 78, "curve": 72, "overall": 80 },
+        { "name": "Ondoa", "speed": 82, "power": 86, "accuracy": 84, "curve": 82, "overall": 84 },
+        { "name": "Bassogog", "speed": 90, "power": 80, "accuracy": 82, "curve": 78, "overall": 83 }
+      ],
+      "goalkeeper": { "name": "Epassy", "reaction": 82, "jump": 86, "reflex": 80, "positioning": 82, "overall": 83 }
+    },
+    {
+      "id": "ivory_coast",
+      "name": "Ivory Coast",
+      "shortName": "CIV",
+      "colors": { "primary": "#FF8200", "secondary": "#009639", "accent": "#FFFFFF" },
+      "gkColors": { "primary": "#000000", "secondary": "#FF8200" },
+      "rating": 85,
+      "players": [
+        { "name": "Koné", "speed": 88, "power": 86, "accuracy": 84, "curve": 80, "overall": 85 },
+        { "name": "Traoré", "speed": 84, "power": 88, "accuracy": 82, "curve": 76, "overall": 83 },
+        { "name": "Boly", "speed": 80, "power": 90, "accuracy": 80, "curve": 74, "overall": 81 },
+        { "name": "Diallo", "speed": 86, "power": 82, "accuracy": 88, "curve": 84, "overall": 85 },
+        { "name": "Sangaré", "speed": 82, "power": 84, "accuracy": 86, "curve": 82, "overall": 84 }
+      ],
+      "goalkeeper": { "name": "Sangaré", "reaction": 84, "jump": 80, "reflex": 86, "positioning": 82, "overall": 83 }
+    },
+    {
+      "id": "south_africa",
+      "name": "South Africa",
+      "shortName": "RSA",
+      "colors": { "primary": "#FFD700", "secondary": "#007749", "accent": "#000000" },
+      "gkColors": { "primary": "#4169E1", "secondary": "#FFD700" },
+      "rating": 80,
+      "players": [
+        { "name": "Mokoena", "speed": 82, "power": 84, "accuracy": 80, "curve": 76, "overall": 81 },
+        { "name": "Zwane", "speed": 86, "power": 78, "accuracy": 84, "curve": 82, "overall": 83 },
+        { "name": "Tau", "speed": 88, "power": 80, "accuracy": 86, "curve": 84, "overall": 85 },
+        { "name": "Mokotjo", "speed": 78, "power": 86, "accuracy": 78, "curve": 72, "overall": 79 },
+        { "name": "Phiri", "speed": 80, "power": 82, "accuracy": 80, "curve": 78, "overall": 80 }
+      ],
+      "goalkeeper": { "name": "Williams", "reaction": 80, "jump": 78, "reflex": 82, "positioning": 80, "overall": 80 }
+    },
+    {
+      "id": "algeria",
+      "name": "Algeria",
+      "shortName": "ALG",
+      "colors": { "primary": "#006233", "secondary": "#FFFFFF", "accent": "#D52B1E" },
+      "gkColors": { "primary": "#D52B1E", "secondary": "#006233" },
+      "rating": 86,
+      "players": [
+        { "name": "Benrahma", "speed": 88, "power": 82, "accuracy": 90, "curve": 88, "overall": 87 },
+        { "name": "Slimani", "speed": 78, "power": 92, "accuracy": 80, "curve": 72, "overall": 81 },
+        { "name": "Atal", "speed": 90, "power": 80, "accuracy": 84, "curve": 82, "overall": 84 },
+        { "name": "Bounedjah", "speed": 82, "power": 88, "accuracy": 86, "curve": 78, "overall": 84 },
+        { "name": "Feghouli", "speed": 84, "power": 84, "accuracy": 88, "curve": 86, "overall": 86 }
+      ],
+      "goalkeeper": { "name": "M'Bolhi", "reaction": 86, "jump": 84, "reflex": 88, "positioning": 84, "overall": 86 }
+    },
+    {
+      "id": "tunisia",
+      "name": "Tunisia",
+      "shortName": "TUN",
+      "colors": { "primary": "#C8102E", "secondary": "#FFFFFF", "accent": "#C8102E" },
+      "gkColors": { "primary": "#1C1C1C", "secondary": "#C8102E" },
+      "rating": 82,
+      "players": [
+        { "name": "Khazri", "speed": 84, "power": 86, "accuracy": 86, "curve": 84, "overall": 85 },
+        { "name": "Msakni", "speed": 86, "power": 80, "accuracy": 84, "curve": 86, "overall": 84 },
+        { "name": "Sliti", "speed": 82, "power": 84, "accuracy": 82, "curve": 78, "overall": 82 },
+        { "name": "Jaziri", "speed": 80, "power": 88, "accuracy": 78, "curve": 74, "overall": 80 },
+        { "name": "Laidouni", "speed": 78, "power": 82, "accuracy": 80, "curve": 80, "overall": 80 }
+      ],
+      "goalkeeper": { "name": "Dahmen", "reaction": 82, "jump": 80, "reflex": 84, "positioning": 82, "overall": 82 }
+    },
+    {
+      "id": "mali",
+      "name": "Mali",
+      "shortName": "MLI",
+      "colors": { "primary": "#14B53A", "secondary": "#FCD116", "accent": "#CE1126" },
+      "gkColors": { "primary": "#CE1126", "secondary": "#14B53A" },
+      "rating": 79,
+      "players": [
+        { "name": "Traoré", "speed": 82, "power": 84, "accuracy": 78, "curve": 76, "overall": 80 },
+        { "name": "Haidara", "speed": 80, "power": 80, "accuracy": 82, "curve": 80, "overall": 81 },
+        { "name": "Koïta", "speed": 86, "power": 78, "accuracy": 80, "curve": 78, "overall": 81 },
+        { "name": "Diaby", "speed": 78, "power": 86, "accuracy": 76, "curve": 72, "overall": 78 },
+        { "name": "Coulibaly", "speed": 84, "power": 82, "accuracy": 80, "curve": 74, "overall": 80 }
+      ],
+      "goalkeeper": { "name": "Diarra", "reaction": 78, "jump": 80, "reflex": 76, "positioning": 80, "overall": 79 }
+    },
+    {
+      "id": "dr_congo",
+      "name": "DR Congo",
+      "shortName": "COD",
+      "colors": { "primary": "#007FFF", "secondary": "#CE1126", "accent": "#F7D618" },
+      "gkColors": { "primary": "#F7D618", "secondary": "#007FFF" },
+      "rating": 81,
+      "players": [
+        { "name": "Bakambu", "speed": 88, "power": 84, "accuracy": 82, "curve": 76, "overall": 83 },
+        { "name": "Mbemba", "speed": 78, "power": 88, "accuracy": 78, "curve": 72, "overall": 79 },
+        { "name": "Wissa", "speed": 86, "power": 82, "accuracy": 84, "curve": 80, "overall": 83 },
+        { "name": "Kakuta", "speed": 84, "power": 80, "accuracy": 86, "curve": 84, "overall": 84 },
+        { "name": "Luyindama", "speed": 76, "power": 90, "accuracy": 76, "curve": 70, "overall": 78 }
+      ],
+      "goalkeeper": { "name": "Matampi", "reaction": 80, "jump": 82, "reflex": 78, "positioning": 80, "overall": 80 }
+    },
+    {
+      "id": "zambia",
+      "name": "Zambia",
+      "shortName": "ZAM",
+      "colors": { "primary": "#198754", "secondary": "#FF8200", "accent": "#000000" },
+      "gkColors": { "primary": "#FFD700", "secondary": "#198754" },
+      "rating": 76,
+      "players": [
+        { "name": "Mwepu", "speed": 82, "power": 80, "accuracy": 78, "curve": 76, "overall": 79 },
+        { "name": "Banda", "speed": 84, "power": 76, "accuracy": 80, "curve": 78, "overall": 80 },
+        { "name": "Daka", "speed": 90, "power": 82, "accuracy": 80, "curve": 72, "overall": 81 },
+        { "name": "Sakala", "speed": 86, "power": 78, "accuracy": 76, "curve": 74, "overall": 79 },
+        { "name": "Chilufya", "speed": 80, "power": 80, "accuracy": 78, "curve": 76, "overall": 79 }
+      ],
+      "goalkeeper": { "name": "Mweene", "reaction": 76, "jump": 78, "reflex": 74, "positioning": 78, "overall": 77 }
+    },
+    {
+      "id": "uganda",
+      "name": "Uganda",
+      "shortName": "UGA",
+      "colors": { "primary": "#000000", "secondary": "#FCDC04", "accent": "#D90000" },
+      "gkColors": { "primary": "#D90000", "secondary": "#000000" },
+      "rating": 75,
+      "players": [
+        { "name": "Onyango", "speed": 80, "power": 82, "accuracy": 76, "curve": 74, "overall": 78 },
+        { "name": "Okwi", "speed": 82, "power": 78, "accuracy": 80, "curve": 76, "overall": 79 },
+        { "name": "Kaddu", "speed": 78, "power": 84, "accuracy": 74, "curve": 70, "overall": 77 },
+        { "name": "Bayo", "speed": 84, "power": 76, "accuracy": 78, "curve": 78, "overall": 79 },
+        { "name": "Miya", "speed": 80, "power": 80, "accuracy": 78, "curve": 76, "overall": 79 }
+      ],
+      "goalkeeper": { "name": "Lukwago", "reaction": 76, "jump": 74, "reflex": 78, "positioning": 76, "overall": 76 }
+    },
+    {
+      "id": "kenya",
+      "name": "Kenya",
+      "shortName": "KEN",
+      "colors": { "primary": "#BB0000", "secondary": "#006600", "accent": "#000000" },
+      "gkColors": { "primary": "#FFD700", "secondary": "#BB0000" },
+      "rating": 74,
+      "players": [
+        { "name": "Olunga", "speed": 84, "power": 86, "accuracy": 80, "curve": 72, "overall": 81 },
+        { "name": "Wanyama", "speed": 78, "power": 88, "accuracy": 76, "curve": 70, "overall": 78 },
+        { "name": "Odhiambo", "speed": 82, "power": 78, "accuracy": 78, "curve": 76, "overall": 79 },
+        { "name": "Ayub", "speed": 80, "power": 80, "accuracy": 76, "curve": 74, "overall": 78 },
+        { "name": "Masika", "speed": 86, "power": 76, "accuracy": 74, "curve": 72, "overall": 77 }
+      ],
+      "goalkeeper": { "name": "Opiyo", "reaction": 74, "jump": 76, "reflex": 72, "positioning": 74, "overall": 74 }
+    }
+  ]
+}

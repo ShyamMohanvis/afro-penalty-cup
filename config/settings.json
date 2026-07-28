@@ -1,0 +1,9 @@
+{
+  "defaultDifficulty": "medium",
+  "defaultVolume": 0.7,
+  "defaultMusicVolume": 0.5,
+  "penaltiesPerRound": 5,
+  "canvasWidth": 1280,
+  "canvasHeight": 720,
+  "targetFPS": 60
+}
